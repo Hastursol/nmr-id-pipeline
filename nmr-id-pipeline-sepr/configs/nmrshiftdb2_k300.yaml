@@ -1,0 +1,20 @@
+# The run reported in the thesis: 300 nmrshiftdb2 compounds, about 5 hours on a 2-core CPU.
+run_name: nmrshiftdb2_k300
+seed: 0
+device: cpu
+
+paths:
+  sdf: data/raw/nmrshiftdb2withsignals.sd
+
+data:
+  source: nmrshiftdb2
+  n_compounds: 300
+  replicates: 20
+
+cnn:
+  epochs: 25
+  patience: 5
+
+siamese:
+  epochs: 20
+  patience: 5

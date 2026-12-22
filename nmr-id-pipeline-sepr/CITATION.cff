@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "nmrid: compound identification from 1H NMR spectra with random forests, 1D CNNs and Siamese CNNs"
+type: software
+authors:
+  - alias: "Hastursol"
+version: 0.1.0
+date-released: 2026-10-07
+license: MIT
+repository-code: "https://github.com/Hastursol/nmr-id-pipeline"
+keywords:
+  - NMR spectroscopy
+  - machine learning
+  - Siamese network
+  - nmrshiftdb2

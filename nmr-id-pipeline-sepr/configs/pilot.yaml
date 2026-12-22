@@ -1,0 +1,18 @@
+# Larger test run with made-up compounds.  The numbers only show that the code works;
+# they are not thesis results.
+run_name: pilot_synthetic
+seed: 0
+device: cpu
+
+data:
+  source: synthetic
+  n_compounds: 300
+  replicates: 20
+
+cnn:
+  epochs: 25
+  patience: 5
+
+siamese:
+  epochs: 20
+  patience: 5
